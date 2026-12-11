@@ -12,3 +12,5 @@
   Fandoms are: Mewgenics, DDLC, Dandys World, Cuphead, Hello Kitty, Saniro, Any disney movie/show, Steps, F.R.I.E.N.D.S, Buddy, Minecraft Args, Old Cartoons, Roblox, Regretevator, DELTARUNE etc! PLEASEE ASK FOR MORE I LOVE GETTING AKSED STUFF <3
 
   Me and Him <3: Bobette and Ginger, Poob and Pest, Susie and Noelle, Kuromi and My Melody!!
+
+  DNI: If your evan's ex friends, i don't wanna interact with somebody who evan obviously feels uncomfy over ;(, Anyone who likes country, most of the people i interacted with and into this style of music kinda all had bad interactions with sorry! -14, Basic DNI criteria..
