@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**theperfectchristmas/theperfectchristmas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img align="left" width="500" alt="image" src="https://static.wikia.nocookie.net/p__/images/2/2c/BobetteCarolynne.png/revision/latest?cb=20251223035548&path-prefix=protagonist" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<p align="center"> Hiya! I'm Matt or Bobette!  
+  
+  My lovely [boyfriend](https://github.com/OV-ERTIME) made me this code, tytytysm!! I go by any pronouns, i mostly prefer feminine terms :D 
+
+  Basic Info: i AM 16 years old! I don't care on what age range above interacts with me but with caution... I also struggle with interaction online, please interact first me and evan are both very anti-social around others sometimes :(. I am turning 17 in august :D, Me and Evan have been hiding this for awhile actually, we both were very scared to see how the others would react, but now we decided to show ourselves now! 
+
+  Fandoms are: Mewgenics, DDLC, Dandys World, Cuphead, Hello Kitty, Saniro, Any disney movie/show, Steps, F.R.I.E.N.D.S, Buddy, Minecraft Args, Old Cartoons, Roblox, Regretevator, DELTARUNE etc! PLEASEE ASK FOR MORE I LOVE GETTING AKSED STUFF <3
+
+  Me and Him <3: Bobette and Ginger, Poob and Pest, Susie and Noelle, Kuromi and My Melody!!
