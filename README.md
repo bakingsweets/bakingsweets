@@ -26,3 +26,5 @@ being bullied :/
 
 <img width="433" height="609" alt="image" src="https://github.com/user-attachments/assets/7c8deb13-6058-49cc-9255-6adcd0501863" />
 
+<img width="313" height="120" alt="image" src="https://github.com/user-attachments/assets/1be14204-d5e9-415b-bbb5-2b233ed74b55" />
+
