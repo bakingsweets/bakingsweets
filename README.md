@@ -21,3 +21,8 @@ my hubby @WR600 <3 yo shut up GORDON IM GONNA GET YOU BRO LMAOO
 - - -
 
 my kids: ; ; ; ; ; ; (gordon hates them btw cancel)
+
+being bullied :/ 
+
+<img width="433" height="609" alt="image" src="https://github.com/user-attachments/assets/7c8deb13-6058-49cc-9255-6adcd0501863" />
+
