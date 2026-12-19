@@ -53,6 +53,6 @@
 <sub>do not interact if you support/encourage the actions of the people of the following
 
 <sub> @snowyrescue <br> @SproutSeedling <br> @timesly <br> @HenryTheHorrid <br> @pawlickk <br> @popfetti <br> @pawchump/karin <br> <br> being friends with these people end up with a softblock don't be surprised if i do go out of my way to block you because of it 
-<br> slight chance that i won't and will say: it is ok if you are friends with these people but don't enourage or support their actions, i just won't interact with you alot no hard feelings <br> only expection is if your friends with karin please stay far away from me (asked me out knowing i was 15 while they were an adult)
+<br> slight chance that i won't and will say: it is ok if you are friends with these people but don't enourage or support their actions, i just won't interact with you alot no hard feelings. <br> only expection is if your friends with karin please stay far away from me (asked me out knowing i was 15 while they were an adult)
 
 </summary> </details>
