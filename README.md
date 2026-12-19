@@ -43,4 +43,16 @@
 
 <sub>  soulvester soulbound voidsharing yume (..◜ᴗ◝..) <br> shrimpo yume sharing , teagan yume sharing , rodger yume sharing (˶˃ᆺ˂˶)
 
+- - -
 
+<div align=center>
+
+<details>
+  <summary><sub>(˶ᵔ ꒳ ᵔ˶)❅</summary>
+
+<sub>do not interact if you support these people
+
+<sub> @snowyrescue <br> @SproutSeedling <br> @timesly <br> @HenryTheHorrid <br> @pawlickk <br> @popfetti <br> @pawchump/karin <br>(more to add if needed, but all added for drama course related reasons or ex-friends)
+
+
+</summary> </details>
