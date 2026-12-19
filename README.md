@@ -48,11 +48,11 @@
 <div align=center>
 
 <details>
-  <summary><sub>(˶ᵔ ꒳ ᵔ˶)❅</summary>
+  <summary><sub>(•́ ᴖ •̀)</summary>
 
-<sub>do not interact if you support these people
+<sub>do not interact if you support/enourge the actions of the people of the following
 
-<sub> @snowyrescue <br> @SproutSeedling <br> @timesly <br> @HenryTheHorrid <br> @pawlickk <br> @popfetti <br> @pawchump/karin <br>(more to add if needed, but all added for drama course related reasons or ex-friends)
-
+<sub> @snowyrescue <br> @SproutSeedling <br> @timesly <br> @HenryTheHorrid <br> @pawlickk <br> @popfetti <br> @pawchump/karin <br> <br> being friends with these people end up with a softblock don't be surprised if i do go out of my way to block you because of it 
+<br> it is ok if you are friends with these people but don't enourage or support their actions, i just won't interact with you alot no hard feelings <br> only expection is if your friends with karin please stay far away from me (asked me out knowing i was 15 while they were an adult)
 
 </summary> </details>
