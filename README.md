@@ -2,9 +2,13 @@
 
 <img align="left" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/60/There%27s_no_time_to_lose%21_Sticker.png/revision/latest?cb=20261218202213"/>
 
+<img align="right" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/c/c4/IT%27S_CHRISTMAS%21_Sticker.png/revision/latest?cb=20261218202256"/>
 
+<div align="right">
 
+<sub> wip
 
+<div align="center">
 
 <p align="center">
 
@@ -24,12 +28,14 @@
 
  - - -
 
-<img align="left" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/c/c4/IT%27S_CHRISTMAS%21_Sticker.png/revision/latest?cb=20261218202256"/>
+
 
 
 <img align="right" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/3/32/Let%27s_go%21_Sticker.png/revision/latest?cb=20261218202347"/>
 
 <div align="right">
+
+ <div align="center">
 
 <sub> don't involve me into drama <br> i am trying to become a better person (ᵕ—ᴗ—) <br> i use soulbounding to cope with most of my trauma
 
