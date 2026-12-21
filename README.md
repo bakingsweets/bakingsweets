@@ -42,7 +42,7 @@
 
 <sub> don't associate me with ex-friends <br> i am better off without these people <br> <img src="https://64.media.tumblr.com/0c6474a621b50a760511111b9c916d48/41aba77ecad2ae03-bd/s75x75_c1/bfe514fbed7e2f479335e9ec3459a3c879e6b732.gif" width=20> most rumors are already solved or for pettyness 
 
-<sub>  soulvester soulbound voidsharing yume (..◜ᴗ◝..) <br> shrimpo yume sharing , teagan yume sharing , rodger yume sharing <img src="https://64.media.tumblr.com/6b6026ade7fe02ac7bd4d122895ad431/41aba77ecad2ae03-84/s75x75_c1/1952b9414f8060ecdb434a109a1784d04725266a.gif" width=20/> (˶˃ᆺ˂˶)
+<sub> soulvester soulbound voidsharing yume (..◜ᴗ◝..) <br> shrimpo yume sharing , teagan yume sharing , rodger yume sharing <img src="https://64.media.tumblr.com/6b6026ade7fe02ac7bd4d122895ad431/41aba77ecad2ae03-84/s75x75_c1/1952b9414f8060ecdb434a109a1784d04725266a.gif" width=20/>
 
 - - -
 
