@@ -1,6 +1,6 @@
 
 
-<img align="left" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/60/There%27s_no_time_to_lose%21_Sticker.png/revision/latest?cb=20261218202213"/>
+<img align="left" width="235"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/60/There%27s_no_time_to_lose%21_Sticker.png/revision/latest?cb=20261218202213"/>
 
 <img align="right" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/c/c4/IT%27S_CHRISTMAS%21_Sticker.png/revision/latest?cb=20261218202256"/>
 
