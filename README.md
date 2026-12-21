@@ -33,7 +33,7 @@
 
 <img align="right" width="230"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/3/32/Let%27s_go%21_Sticker.png/revision/latest?cb=20261218202347"/>
 
-<img align="left" width="230" src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/7/7d/Are_you_ready%3F_Sticker.png/revision/latest?cb=20261218202237"/>
+<img align="left" width="230" src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/d/de/Let%27s_share_Sticker.png/revision/latest?cb=20261218202328"/>
 
 <div align="right">
 
