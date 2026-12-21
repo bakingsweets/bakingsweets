@@ -19,8 +19,7 @@
 
 <sub> i can be blunt or disrespectful in general <br> looking for cuddle buddies ◝(ᵔᗜᵔ)◜
 
-
- <sub> soulvester and ginger enthusiast (¬`‸´¬)  <br> yumeshipper + muitishipper & ginger fictkin (possibly fullfic)
+<sub> <img src="https://64.media.tumblr.com/0ec907e000141b68c958d0f3b01d3be3/41aba77ecad2ae03-c1/s75x75_c1/09e1408b3a6cf0f4128238f185cc7c70d7e4d810.gif" width=10> soulvester and ginger enthusiast (¬`‸´¬)  <br> yumeshipper + muitishipper & ginger fictkin (possibly fullfic)
 
 
 
