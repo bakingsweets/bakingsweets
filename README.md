@@ -1,4 +1,4 @@
-<img align="center" width="300" src="https://64.media.tumblr.com/b8e37c59da317a3e1510537a23c3cef7/13de5123ce334afe-17/s2048x3072/f6b0d5c4dfc385d5aee2d4e8a49e5fc6626fba11.gif"/> <img align="center" width="300" src="https://64.media.tumblr.com/b8e37c59da317a3e1510537a23c3cef7/13de5123ce334afe-17/s2048x3072/f6b0d5c4dfc385d5aee2d4e8a49e5fc6626fba11.gif"/> <img align="center" width="300" src="https://64.media.tumblr.com/b8e37c59da317a3e1510537a23c3cef7/13de5123ce334afe-17/s2048x3072/f6b0d5c4dfc385d5aee2d4e8a49e5fc6626fba11.gif"/>
+<img align="center" width="350" src="https://64.media.tumblr.com/b8e37c59da317a3e1510537a23c3cef7/13de5123ce334afe-17/s2048x3072/f6b0d5c4dfc385d5aee2d4e8a49e5fc6626fba11.gif"/> <img align="center" width="350" src="https://64.media.tumblr.com/b8e37c59da317a3e1510537a23c3cef7/13de5123ce334afe-17/s2048x3072/f6b0d5c4dfc385d5aee2d4e8a49e5fc6626fba11.gif"/>
 
 
 <img align="left" width="238"  src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/60/There%27s_no_time_to_lose%21_Sticker.png/revision/latest?cb=20261218202213"/>
