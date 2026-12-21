@@ -38,9 +38,9 @@
 
  <div align="center">
 
-<sub> don't involve me into drama <br> i am trying to become a better person (ᵕ—ᴗ—) <br> <img src="https://64.media.tumblr.com/5e10d29b6ca07e57f9ebd74cfc732066/41aba77ecad2ae03-68/s75x75_c1/475adc2afef0d680e0390e7854d7333ca3168f2d.gif" width=20/> i use soulbounding to cope with most of my trauma
+<sub> don't involve me into drama <br> i am trying to become a better person (ᵕ—ᴗ—) <br> i use soulbounding to cope with most of my trauma <img src="https://64.media.tumblr.com/5e10d29b6ca07e57f9ebd74cfc732066/41aba77ecad2ae03-68/s75x75_c1/475adc2afef0d680e0390e7854d7333ca3168f2d.gif" width=20/>
 
-<sub> don't associate me with ex-friends <br> i am better off without these people <br> most rumors are already solved or for pettyness <img src="https://64.media.tumblr.com/0c6474a621b50a760511111b9c916d48/41aba77ecad2ae03-bd/s75x75_c1/bfe514fbed7e2f479335e9ec3459a3c879e6b732.gif" width=20>
+<sub> <img src="https://64.media.tumblr.com/0c6474a621b50a760511111b9c916d48/41aba77ecad2ae03-bd/s75x75_c1/bfe514fbed7e2f479335e9ec3459a3c879e6b732.gif" width=20> don't associate me with ex-friends <br> i am better off without these people <br> most rumors are already solved or for pettyness 
 
 <sub>  soulvester soulbound voidsharing yume (..◜ᴗ◝..) <br> shrimpo yume sharing , teagan yume sharing , rodger yume sharing (˶˃ᆺ˂˶)
 
