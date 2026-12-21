@@ -6,7 +6,7 @@
 
 <div align="right">
 
-<sub> wip
+<sub> theres only no coal sticker because the wiki sucks
 
 <div align="center">
 
