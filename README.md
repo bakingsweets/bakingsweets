@@ -12,7 +12,7 @@
 
 <p align="center">
 
- <sub> elijah / evan (matt or felix is reserved for jax and gordon only)  <br> infp (⁎˃ᴗ˂⁎) bpd  depression  & suspected c-ptsd
+ <sub> elijah / evan (matt or felix is reserved for jax and gordon only)  <br> infp (⁎˃ᴗ˂⁎) bpd  depression  & suspected c-ptsd <img src="https://64.media.tumblr.com/dc572ace4d908f5e3a9bc4f7f5ee5a90/41aba77ecad2ae03-e4/s75x75_c1/8d73d2f279627631e98048d167b1c44d5d7a62f5.gif" width=20/>
 
 
  <sub> not looking for friends  <br>  i block freely •︡n•︠ (test your luck) 
