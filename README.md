@@ -47,7 +47,7 @@
 
 - - -
 
-<div align=center>
+<div align=left>
 
 <details>
   <summary><sub>(•́ ᴖ •̀)</summary>
@@ -58,3 +58,13 @@
 <br> slight chance that i won't and will say: it is ok if you are friends with these people but don't enourage or support their actions, i just won't interact with you alot no hard feelings. <br> only expection is if your friends with karin please stay far away from me (asked me out knowing i was 15 while they were an adult)
 
 </summary> </details>
+
+
+<div align=right>
+
+ <details>
+  <summary><sub>pts flowercrown virus</summary>
+
+ <img src="https://media.discordapp.net/attachments/1476777634817118269/1584810678177366126/Screenshot_2026-12-22_at_12.50.24_AM.png?ex=6b2b6176&is=6b2a0ff6&hm=895a2b1d14baa05017be315885e52166cfaba08227ff19d2a5e23dc25e0a0505&format=webp&quality=lossless&width=924&height=1280" width=250/> <img width="227" src="https://github.com/user-attachments/assets/6b517a6c-d6a3-4551-bfdb-bbd6528234f5" /> <img width="201" height="192" alt="image" src="https://github.com/user-attachments/assets/1d484970-89dd-4309-826a-7c9511afa7f3" />
+
+ 
